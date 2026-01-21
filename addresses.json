@@ -1,0 +1,7 @@
+[
+  { "name": "Montreal low", "address": "34.118.139.221" },
+  { "name": "Montreal high", "address": "34.152.13.224" },
+  { "name": "Toronto", "address": "34.124.122.104" },
+  { "name": "Virginia", "address": "34.86.234.131" },
+  { "name": "Ohio", "address": "34.162.67.191" }
+]
